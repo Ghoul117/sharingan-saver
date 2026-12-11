@@ -1,0 +1,3 @@
+__pycache__/
+# local backups of earlier looks
+*_v[0-9]*.py
